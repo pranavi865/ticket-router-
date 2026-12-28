@@ -5,5 +5,5 @@
   "train_seconds": 162.84668827056885,
   "class_weighting": false,
   "best_epoch": 10,
-  "best_val_macro_f1": 0.5271659133906895
+  "best_val_macro_f1": 0.5294448583247967
 }
